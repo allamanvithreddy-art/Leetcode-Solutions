@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0189-rotate-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0877-stone-game](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0877-stone-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3875-construct-uniform-parity-array-i](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -38,6 +39,7 @@
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0877-stone-game) |
 | [3875-construct-uniform-parity-array-i](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -68,6 +70,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0189-rotate-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
