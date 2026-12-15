@@ -10,6 +10,7 @@
 | [0283-move-zeroes](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0877-stone-game](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [2643-row-with-maximum-ones](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3875-construct-uniform-parity-array-i](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -133,4 +134,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
+## Matrix
+|  |
+| ------- |
+| [2643-row-with-maximum-ones](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2643-row-with-maximum-ones) |
 <!---LeetCode Topics End-->
