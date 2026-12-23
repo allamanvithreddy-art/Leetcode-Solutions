@@ -45,6 +45,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0877-stone-game) |
 | [3875-construct-uniform-parity-array-i](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -71,6 +72,7 @@
 | [0014-longest-common-prefix](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 ## Two Pointers
 |  |
 | ------- |
@@ -145,4 +147,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
