@@ -17,6 +17,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -43,6 +44,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
@@ -69,6 +71,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
