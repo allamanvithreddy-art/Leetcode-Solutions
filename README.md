@@ -80,6 +80,7 @@
 | [0205-isomorphic-strings](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0443-string-compression) |
 ## Two Pointers
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [0443-string-compression](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Trie
