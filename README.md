@@ -15,6 +15,7 @@
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0877-stone-game](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [2643-row-with-maximum-ones](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -52,6 +53,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Math
 |  |
@@ -62,6 +64,7 @@
 | [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [3875-construct-uniform-parity-array-i](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
@@ -185,6 +188,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -195,9 +199,19 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
