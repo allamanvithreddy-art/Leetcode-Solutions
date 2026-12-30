@@ -25,6 +25,7 @@
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
@@ -45,6 +46,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Math
 |  |
@@ -84,6 +86,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0443-string-compression) |
+| [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -111,6 +114,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Tree
 |  |
@@ -169,4 +173,12 @@
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0134-gas-station) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
