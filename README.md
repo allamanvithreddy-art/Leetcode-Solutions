@@ -9,6 +9,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0134-gas-station) |
+| [0169-majority-element](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0283-move-zeroes) |
@@ -25,6 +26,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -50,6 +52,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -121,6 +124,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -197,6 +201,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -214,4 +219,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/allamanvithreddy-art/Leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
